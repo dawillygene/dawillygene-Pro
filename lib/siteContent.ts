@@ -753,6 +753,52 @@ export const products: ProductRecord[] = [
       },
     ],
   },
+  {
+    slug: 'wallet-tz',
+    name: 'WalletTz',
+    type: 'Personal finance tracking app',
+    category: 'Featured Products',
+    featured: true,
+    shortSummary:
+      'A personal finance app for recording income, expenses, budgets, savings goals, debts, and shared expenses with public legal and privacy information prepared for release.',
+    industryDomain: 'Personal Finance / Mobile App',
+    targetUsers: ['Individuals', 'Budget-conscious users', 'Small household finance trackers'],
+    problemSolved:
+      'People need a simple way to record daily money movement, understand budgets, and keep personal financial records without confusing the app for banking or payments.',
+    businessValue:
+      'Creates a release-ready personal finance product surface with clear privacy, terms, support, and account deletion information for app-store review.',
+    techStack: ['Mobile app', 'Personal finance records', 'Budget tracking', 'Receipt support', 'Google Play compliance'],
+    architectureStyle: 'Mobile personal-finance tracker with account data, user-entered financial records, export, and deletion workflows',
+    rolePlayed: 'Product owner, mobile app builder, and release compliance preparer',
+    status: 'Production',
+    year: 2026,
+    screenshots: ['App logo', 'Legal and privacy page', 'Account deletion instructions', 'Google Play disclosure'],
+    keyFeatures: ['Income and expense tracking', 'Budget management', 'Savings goals', 'Debt records', 'Data export', 'Account deletion'],
+    metrics: ['Public legal page available', 'Privacy and terms drafted', 'Google Play permission disclosure included'],
+    timeline: 'Pre-release public compliance and app-store preparation',
+    teamSize: 'Solo product build',
+    clientType: 'Personal finance mobile app',
+    image: '/wallettz-logo.png',
+    imageAlt: 'WalletTz red app logo on a dark background',
+    platforms: ['Android', 'Personal Finance'],
+    links: [{ label: 'Legal Page', href: '/wallet-tz/legal' }],
+    liveDemoLink: '/wallet-tz/legal',
+    caseStudySections: [
+      {
+        title: 'Overview',
+        body: 'WalletTz is a personal finance tracking app for recording income, expenses, budgets, savings goals, debts, and shared expenses.',
+      },
+      {
+        title: 'Release Positioning',
+        body: 'The public release materials are careful to describe WalletTz as a record-keeping tool, not as a bank, lender, payment processor, or financial advisor.',
+        bullets: ['Privacy policy prepared', 'Terms of service prepared', 'Account deletion path documented'],
+      },
+      {
+        title: 'Google Play Readiness',
+        body: 'The product page gives app-store reviewers a public destination for privacy, terms, support, developer identity, sensitive permission disclosure, and deletion instructions.',
+      },
+    ],
+  },
 ];
 
 export const services = [
