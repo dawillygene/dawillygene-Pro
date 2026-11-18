@@ -255,7 +255,7 @@ export const featuredTestimonials = [
 
 export const codeCredibility = {
   intro:
-    'The site now makes code credibility explicit through selected repositories, reusable patterns, architecture notes, and documentation-focused artifacts rather than relying on a generic GitHub link alone.',
+    'Selected repositories, reusable patterns, and architecture notes that show how systems are structured, secured, and documented — not just what they look like.',
   qualityRules: [
     'Feature repositories that communicate structure and intent clearly',
     'Prefer projects with clean README direction and maintainable code organization',
@@ -317,11 +317,11 @@ export const products: ProductRecord[] = [
     imageAlt: 'Soko Mtaani mobile shopping app displayed in a local market setting',
     platforms: ['Web', 'Android', 'iPhone'],
     links: [
-      { label: 'Website', href: 'https://sokomtaani.co.tz/' },
+      { label: 'Website', href: 'https://sokomtaani.com/' },
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=tz.co.sokomtaani' },
       { label: 'App Store', href: 'https://apps.apple.com/us/app/soko-mtaani/id6590633354' },
     ],
-    liveDemoLink: 'https://sokomtaani.co.tz/',
+    liveDemoLink: 'https://sokomtaani.com/',
     caseStudySections: [
       {
         title: 'Overview',
@@ -634,15 +634,18 @@ export const products: ProductRecord[] = [
     year: 2026,
     screenshots: ['Login page', 'Dashboard access flow', 'Tenant registration prompt', 'Inventory and billing modules', 'Prescription-era workflow framing'],
     keyFeatures: ['Sign-in dashboard', 'Pharmacy registration', 'Multi-tenant structure', 'POS workflow foundation', 'Inventory and billing positioning'],
-    metrics: ['Live hosted frontend', 'Public app metadata labels it as multi-tenant', 'Branded as Gene Pharmacy and powered by Genelabs Tanzania'],
+    metrics: ['Live on the web and Google Play', 'Public app metadata labels it as multi-tenant', 'Branded as Gene Pharmacy and powered by Genelabs Tanzania'],
     timeline: 'Active frontend delivery and product shaping',
     teamSize: 'Lean product build',
     clientType: 'Healthcare retail system',
     image: '/gene-pharmacy-pos.png',
     imageAlt: 'Gene Pharmacy POS portfolio graphic showing secure login and management workflow',
-    platforms: ['Web', 'POS', 'Multi-tenant SaaS'],
-    links: [{ label: 'Live App', href: 'https://gene-pharmacy-frontend.vercel.app/login' }],
-    liveDemoLink: 'https://gene-pharmacy-frontend.vercel.app/login',
+    platforms: ['Web', 'Android', 'POS', 'Multi-tenant SaaS'],
+    links: [
+      { label: 'Website', href: 'https://gene.leotap.com/' },
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.dawillygene.genepharmacy' },
+    ],
+    liveDemoLink: 'https://gene.leotap.com/',
     caseStudySections: [
       {
         title: 'Overview',
@@ -652,6 +655,11 @@ export const products: ProductRecord[] = [
         title: 'Observed Product Signals',
         body: 'The live app metadata and public login UI point to a multi-tenant structure, dashboard-based access, and a registration path for new pharmacy owners.',
         bullets: ['Page title: Gene Pharmacy', 'Description: Multi-tenant pharmacy management system', 'Register your pharmacy flow visible on the login page'],
+      },
+      {
+        title: 'Platform Reach',
+        body: 'Gene Pharmacy is live on the web at gene.leotap.com and published as an Android app on Google Play.',
+        bullets: ['Website: gene.leotap.com', 'Google Play package: com.dawillygene.genepharmacy'],
       },
       {
         title: 'Operational Direction',
@@ -754,47 +762,56 @@ export const products: ProductRecord[] = [
     ],
   },
   {
-    slug: 'wallet-tz',
-    name: 'WalletTz',
+    slug: 'gentlestep',
+    name: 'Gentlestep',
     type: 'Personal finance tracking app',
     category: 'Featured Products',
     featured: true,
     shortSummary:
-      'A personal finance app for recording income, expenses, budgets, savings goals, debts, and shared expenses with public legal and privacy information prepared for release.',
+      'A personal finance app (formerly WalletTz) for recording income, expenses, budgets, savings goals, debts, and shared expenses — live on Google Play and the web.',
     industryDomain: 'Personal Finance / Mobile App',
     targetUsers: ['Individuals', 'Budget-conscious users', 'Small household finance trackers'],
     problemSolved:
       'People need a simple way to record daily money movement, understand budgets, and keep personal financial records without confusing the app for banking or payments.',
     businessValue:
-      'Creates a release-ready personal finance product surface with clear privacy, terms, support, and account deletion information for app-store review.',
-    techStack: ['Mobile app', 'Personal finance records', 'Budget tracking', 'Receipt support', 'Google Play compliance'],
+      'Gives users a clear, private record of their money on Android and the web, backed by transparent privacy, terms, support, and account deletion information.',
+    techStack: ['Android app', 'Web app', 'REST API backend', 'Budget tracking', 'Receipt support'],
     architectureStyle: 'Mobile personal-finance tracker with account data, user-entered financial records, export, and deletion workflows',
     rolePlayed: 'Product owner, mobile app builder, and release compliance preparer',
     status: 'Production',
     year: 2026,
-    screenshots: ['App logo', 'Legal and privacy page', 'Account deletion instructions', 'Google Play disclosure'],
+    screenshots: ['App logo', 'Web app', 'Legal and privacy page', 'Account deletion instructions'],
     keyFeatures: ['Income and expense tracking', 'Budget management', 'Savings goals', 'Debt records', 'Data export', 'Account deletion'],
-    metrics: ['Public legal page available', 'Privacy and terms drafted', 'Google Play permission disclosure included'],
-    timeline: 'Pre-release public compliance and app-store preparation',
+    metrics: ['Published on Google Play', 'Web app at walletapi.dawillygene.com', 'Public privacy, terms, and deletion page'],
+    timeline: 'Launched on Google Play and the web; renamed from WalletTz to Gentlestep',
     teamSize: 'Solo product build',
     clientType: 'Personal finance mobile app',
     image: '/wallettz-logo.png',
-    imageAlt: 'WalletTz red app logo on a dark background',
-    platforms: ['Android', 'Personal Finance'],
-    links: [{ label: 'Legal Page', href: '/wallet-tz/legal' }],
-    liveDemoLink: '/wallet-tz/legal',
+    imageAlt: 'Gentlestep app logo on a dark background',
+    platforms: ['Android', 'Web', 'Personal Finance'],
+    links: [
+      { label: 'Website', href: 'https://walletapi.dawillygene.com/' },
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.dawillygene.gentlestep' },
+      { label: 'Legal Page', href: '/gentlestep/legal' },
+    ],
+    liveDemoLink: 'https://walletapi.dawillygene.com/',
     caseStudySections: [
       {
         title: 'Overview',
-        body: 'WalletTz is a personal finance tracking app for recording income, expenses, budgets, savings goals, debts, and shared expenses.',
+        body: 'Gentlestep (formerly WalletTz) is a personal finance tracking app for recording income, expenses, budgets, savings goals, debts, and shared expenses.',
       },
       {
         title: 'Release Positioning',
-        body: 'The public release materials are careful to describe WalletTz as a record-keeping tool, not as a bank, lender, payment processor, or financial advisor.',
+        body: 'The public release materials are careful to describe Gentlestep as a record-keeping tool, not as a bank, lender, payment processor, or financial advisor.',
         bullets: ['Privacy policy prepared', 'Terms of service prepared', 'Account deletion path documented'],
       },
       {
-        title: 'Google Play Readiness',
+        title: 'Platform Reach',
+        body: 'Gentlestep is published on Google Play and available on the web at walletapi.dawillygene.com.',
+        bullets: ['Google Play package: com.dawillygene.gentlestep', 'Website: walletapi.dawillygene.com', 'Legal page: dawillygene.com/gentlestep/legal'],
+      },
+      {
+        title: 'Google Play Compliance',
         body: 'The product page gives app-store reviewers a public destination for privacy, terms, support, developer identity, sensitive permission disclosure, and deletion instructions.',
       },
     ],
@@ -852,7 +869,7 @@ export const repositories: RepositoryRecord[] = [
     name: 'dawillygene',
     href: 'https://github.com/dawillygene',
     category: 'Portfolio / Product Studio',
-    summary: 'The current Next.js portfolio codebase, now structured around products, case studies, standards, resume, blog, labs, docs, and conversion paths.',
+    summary: 'The Next.js codebase behind this site, structured around products, case studies, standards, resume, blog, labs, and documentation.',
     qualitySignals: ['Multi-page information architecture', 'Static generation', 'Structured metadata and sitemap', 'Reusable content-driven sections'],
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
   },
@@ -1129,7 +1146,7 @@ export const resumeSummary = {
   ],
   certifications: [
     'Open-source contributor — ClickPesa Laravel package (Packagist)',
-    'Google Play published developer — Soko Mtaani, LeoTap',
+    'Google Play published developer — Soko Mtaani, LeoTap, Gene Pharmacy',
   ],
   techGroups: {
     Languages: ['JavaScript', 'TypeScript', 'PHP', 'Java', 'SQL'],
