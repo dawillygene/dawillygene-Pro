@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/team`, lastModified, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/testimonials`, lastModified, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/contact`, lastModified, changeFrequency: 'yearly', priority: 0.7 },
-    { url: `${baseUrl}/wallet-tz/legal`, lastModified, changeFrequency: 'yearly', priority: 0.8 },
+    { url: `${baseUrl}/gentlestep/legal`, lastModified, changeFrequency: 'yearly', priority: 0.8 },
     ...products.map((product) => ({
       url: `${baseUrl}/products/${product.slug}`,
       lastModified,
