@@ -1,15 +1,15 @@
 import type { Metadata, Viewport } from 'next';
-import { Geist_Mono, Playfair_Display } from 'next/font/google';
+import { Geist, Geist_Mono } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
 import { AuthProvider } from '@/lib/AuthContext';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import FadeInObserver from '@/components/FadeInObserver';
 
-const playfairDisplay = Playfair_Display({
-  variable: '--font-playfair',
+const geistSans = Geist({
+  variable: '--font-geist-sans',
   subsets: ['latin'],
-  display: "swap",
+  display: 'swap',
 });
 
 const geistMono = Geist_Mono({
@@ -22,8 +22,8 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#f6f7f4' },
-    { media: '(prefers-color-scheme: dark)', color: '#111315' },
+    { media: '(prefers-color-scheme: light)', color: '#fafaf9' },
+    { media: '(prefers-color-scheme: dark)', color: '#0a0d0f' },
   ],
 };
 
@@ -238,7 +238,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${playfairDisplay.variable} ${geistMono.variable} antialiased`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         {/* Invisible SEO/Accessibility Signature Block */}
         <span style={{
           position: 'absolute',
