@@ -144,7 +144,7 @@ export default async function ProductCaseStudyPage({ params }: ProductCaseStudyP
           <div className="section-header" style={{ textAlign: 'left', marginBottom: '1.5rem' }}>
             <div className="section-badge">Case Study Breakdown</div>
             <p style={{ marginLeft: 0 }}>
-              Each section below maps to the structure requested in the specification: problem framing, architecture thinking, engineering challenges, impact, and roadmap.
+              A closer look at the problem, architecture, engineering challenges, impact, and roadmap behind the product.
             </p>
           </div>
           <div className="advanced-grid">
