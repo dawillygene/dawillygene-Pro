@@ -20,16 +20,18 @@ export default function PageHero({
 }: PageHeroProps) {
   return (
     <section className="section page-hero">
+      <div className="grid-backdrop" aria-hidden="true" />
       <div className="container page-hero-grid">
         <div>
           <div className="section-badge">{eyebrow}</div>
-          <h1 style={{ maxWidth: 760 }}>{title}</h1>
+          <h1 style={{ maxWidth: 820 }}>{title}</h1>
           <p className="page-hero-copy">{description}</p>
           {(primaryCta || secondaryCta) && (
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.85rem', marginTop: '1.5rem' }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '2rem' }}>
               {primaryCta ? (
                 <Link className="btn-primary" href={primaryCta.href}>
                   {primaryCta.label}
+                  <span aria-hidden="true">→</span>
                 </Link>
               ) : null}
               {secondaryCta ? (
