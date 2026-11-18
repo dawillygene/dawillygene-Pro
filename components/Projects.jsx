@@ -12,7 +12,7 @@ const DEFAULT_PROJECTS = [
     title: 'Soko Mtaani',
     description: 'Tanzania-focused grocery marketplace with web, Android, and iOS apps for fresh food delivery from local markets. Live on Google Play and App Store.',
     skills: ['React', 'Node.js', 'Android', 'iOS', 'Digital Payments'],
-    link: 'https://sokomtaani.co.tz/',
+    link: 'https://sokomtaani.com/',
   },
   {
     icon: 'fas fa-bolt',
@@ -28,7 +28,7 @@ const DEFAULT_PROJECTS = [
     title: 'Gene Pharmacy POS',
     description: 'Multi-tenant pharmacy management and point-of-sale system with secure dashboard access, inventory workflows, and role-based controls.',
     skills: ['Next.js', 'TypeScript', 'Multi-tenant Auth', 'POS Workflows'],
-    link: 'https://gene-pharmacy-frontend.vercel.app/login',
+    link: 'https://gene.leotap.com/',
   },
   {
     icon: 'fas fa-code',
