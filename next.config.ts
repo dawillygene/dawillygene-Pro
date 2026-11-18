@@ -50,6 +50,13 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'lh3.googleusercontent.com' },
     ],
   },
+  async redirects() {
+    return [
+      { source: '/wallet-tz/legal', destination: '/gentlestep/legal', permanent: true },
+      { source: '/wallet-tz', destination: '/gentlestep/legal', permanent: true },
+      { source: '/products/wallet-tz', destination: '/products/gentlestep', permanent: true },
+    ];
+  },
   async headers() {
     return [
       {
