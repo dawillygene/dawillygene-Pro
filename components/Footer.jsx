@@ -8,7 +8,7 @@ const socialIcons = {
   TikTok: 'fa-brands fa-tiktok',
 };
 
-const footerProducts = ['soko-mtaani', 'gene-pharmacy-pos', 'leotap', 'gentlestep', 'zanema']
+const footerProducts = ['soko-mtaani', 'gene-pharmacy-pos', 'leotap', 'gentlestep']
   .map((slug) => products.find((product) => product.slug === slug))
   .filter(Boolean);
 

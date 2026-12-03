@@ -8,14 +8,14 @@ const DEFAULT_EXPERIENCES = [
     period: '2024 — Present',
     title: 'Founder & Lead Software Engineer',
     company: 'GeneLabs Software Tz',
-    description: 'Leading product engineering for Soko Mtaani (grocery marketplace), LeoTap (super app), Gene Pharmacy POS (multi-tenant SaaS), and client platforms including ZANEMA and Salum Transports.',
+    description: 'Leading product engineering for Soko Mtaani (grocery marketplace), LeoTap (super app), Gene Pharmacy POS (multi-tenant SaaS), and client platforms including Salum Transports.',
     skills: ['Next.js', 'React', 'Node.js', 'Laravel', 'Android', 'iOS'],
   },
   {
     period: '2023 — 2024',
     title: 'Full-Stack Software Engineer',
     company: 'Freelance & Client Projects',
-    description: 'Built the ZANEMA website for the Zanzibar Employers Association, Salum Transports corporate site, RAKIASA community platform, and internal operations portals for logistics businesses.',
+    description: 'Built the Salum Transports corporate site and internal operations portals for logistics businesses.',
     skills: ['Laravel', 'React', 'MySQL', 'REST APIs', 'Responsive Web'],
   },
   {

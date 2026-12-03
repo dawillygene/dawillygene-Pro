@@ -39,14 +39,6 @@ const DEFAULT_PROJECTS = [
     link: 'https://github.com/dawillygene/clickpesa-laravel',
   },
   {
-    icon: 'fas fa-landmark',
-    badge: { text: 'Client Website' },
-    title: 'ZANEMA',
-    description: 'Official website for the Zanzibar Employers Association — presenting membership services, labour relations support, and legal advisory.',
-    skills: ['Responsive Web', 'CMS', 'SEO', 'Institutional UX'],
-    link: 'https://www.zanema.org/',
-  },
-  {
     icon: 'fas fa-truck',
     badge: { text: 'Client Website' },
     title: 'Salum Transports',

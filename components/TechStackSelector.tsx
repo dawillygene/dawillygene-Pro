@@ -75,7 +75,7 @@ const SOLUTIONS: Solution[] = [
     title: 'Enterprise Web Showcase',
     subtitle: 'For institutional credibility & conversions',
     icon: 'fa-solid fa-building',
-    description: 'Designed for membership portals (like ZANEMA) and transport directories (like Salum Transports) requiring elite design.',
+    description: 'Designed for membership portals and transport directories like Salum Transports.',
     metrics: '100/100',
     metricLabel: 'Lighthouse SEO Score',
     bestPractice: 'Perfect semantic layout structures to maximize search engine authority.',

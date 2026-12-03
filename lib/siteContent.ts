@@ -13,6 +13,7 @@ export interface ProductRecord {
   type: string;
   category: ProductCategory;
   featured: boolean;
+  hidden?: boolean;
   shortSummary: string;
   industryDomain: string;
   targetUsers: string[];
@@ -287,7 +288,7 @@ export const contactFaqs: FaqRecord[] = [
   },
 ];
 
-export const products: ProductRecord[] = [
+const productRecords: ProductRecord[] = [
   {
     slug: 'soko-mtaani',
     name: 'Soko Mtaani',
@@ -398,6 +399,7 @@ export const products: ProductRecord[] = [
   {
     slug: 'zanema',
     name: 'ZANEMA',
+    hidden: true,
     type: 'Membership and employer services website',
     category: 'Featured Products',
     featured: true,
@@ -638,8 +640,8 @@ export const products: ProductRecord[] = [
     timeline: 'Active frontend delivery and product shaping',
     teamSize: 'Lean product build',
     clientType: 'Healthcare retail system',
-    image: '/gene-pharmacy-pos.png',
-    imageAlt: 'Gene Pharmacy POS portfolio graphic showing secure login and management workflow',
+    image: '/icons/gene-pharmacy-512.png',
+    imageAlt: 'Gene Pharmacy POS logo',
     platforms: ['Web', 'Android', 'POS', 'Multi-tenant SaaS'],
     links: [
       { label: 'Website', href: 'https://gene.leotap.com/' },
@@ -719,6 +721,7 @@ export const products: ProductRecord[] = [
   {
     slug: 'rakiasa',
     name: 'RAKIASA',
+    hidden: true,
     type: 'Community and NGO website',
     category: 'Product Archive',
     featured: false,
@@ -817,6 +820,8 @@ export const products: ProductRecord[] = [
     ],
   },
 ];
+
+export const products = productRecords.filter((product) => !product.hidden);
 
 export const services = [
   {
@@ -1123,14 +1128,14 @@ export const resumeSummary = {
       role: 'Founder & Lead Software Engineer',
       organization: 'GeneLabs Software Tz',
       summary:
-        'Leading product engineering for Soko Mtaani, LeoTap, Gene Pharmacy POS, and client platforms including ZANEMA and Salum Transports.',
+        'Leading product engineering for Soko Mtaani, LeoTap, Gene Pharmacy POS, and client platforms including Salum Transports.',
     },
     {
       period: '2022 - 2024',
       role: 'Full-Stack Software Engineer',
       organization: 'Freelance & Client Projects',
       summary:
-        'Built client websites (ZANEMA, Salum Transports, RAKIASA), Android apps, REST APIs, and published the ClickPesa Laravel open-source package.',
+        'Built client websites including Salum Transports, developed Android apps and REST APIs, and published the ClickPesa Laravel open-source package.',
     },
     {
       period: '2019 - 2021',
